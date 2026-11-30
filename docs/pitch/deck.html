@@ -880,8 +880,8 @@
       <div class="card" style="display: flex; gap: 26px; align-items: center; font-size: 21px">
         <span class="tag nb">Stack</span>
         <span
-          >React 19 + Vite dashboard · Hono API on Node · Postgres (Supabase) · HollrAI phone calls
-          · shared Zod contracts · Docker Compose</span
+          >React 19 + Vite dashboard · Hono API on Node · Postgres (Supabase) · HollrAI end to end
+          (telephony, Sarvam speech, voice agent) · shared Zod contracts · Docker Compose</span
         >
       </div>
       <div class="foot">
@@ -906,7 +906,7 @@
         <tr>
           <td><b>HollrAI</b><br /><span class="small">our team’s own voice company</span></td>
           <td>
-            Places and receives the phone calls and runs the voice agent. Planned: missed-call
+            Runs every call end to end: telephony, speech and the voice agent. Planned: missed-call
             callback, voice cloning.
           </td>
           <td><span class="tag ok">Live</span></td>
@@ -917,11 +917,11 @@
           </td>
         </tr>
         <tr>
-          <td><b>Speech</b><br /><span class="small">Sarvam for Hindi and English</span></td>
+          <td><b>Sarvam</b><br /><span class="small">speech, inside HollrAI</span></td>
           <td>Speech-to-text and text-to-speech for Hindi, English and Hinglish.</td>
-          <td><span class="tag wait">[TO CONFIRM]</span></td>
-          <td>Other Indian-language speech providers as a fallback.</td>
-          <td>Switch provider. The prompt and the dashboard don’t change.</td>
+          <td><span class="tag ok">Live</span></td>
+          <td>HollrAI can route speech to other Indian-language providers.</td>
+          <td>HollrAI switches the speech provider. The prompt and the dashboard don’t change.</td>
         </tr>
         <tr>
           <td><b>LLM</b></td>
@@ -994,7 +994,7 @@
         </div>
       </div>
       <div class="card">
-        <h3>How we reach the first users <span class="tag wait">[TO CONFIRM with team]</span></h3>
+        <h3>How we reach the first users</h3>
         <div class="g g4" style="margin-top: 10px; font-size: 20px; gap: 16px">
           <div><b>Our own families and networks</b> in Thane, Mumbai and Pune.</div>
           <div>
@@ -1056,14 +1056,14 @@
           <div class="small" style="font-size: 20px">
             Pay per minute of talk time. Simple for families who want to try it.
           </div>
-          <div class="mid" style="margin-top: 12px; font-size: 28px">₹[TO CONFIRM] / min</div>
+          <div class="mid" style="margin-top: 12px; font-size: 28px">Pay as you go</div>
         </div>
         <div class="card stripe t">
           <h3>Monthly plan</h3>
           <div class="small" style="font-size: 20px">
             Included minutes for daily calls. Recurring revenue from a daily habit.
           </div>
-          <div class="mid" style="margin-top: 12px; font-size: 28px">₹[TO CONFIRM] / month</div>
+          <div class="mid" style="margin-top: 12px; font-size: 28px">Subscription</div>
         </div>
         <div class="card stripe h">
           <h3>Premium voice</h3>
@@ -1221,7 +1221,8 @@
             Ritwik’s grandmother has acute dementia. Every day the family asks “What did you eat?
             Who is speaking?”, and every day it ends in frustration. People lose patience. A patient
             voice that calls every day, remembers her stories and tells the family what changed does
-            not.
+            not. Early feedback: a senior neurosurgeon at AIIMS Delhi called the memory angle a
+            potential game changer (an informal conversation, not a study).
           </div>
         </div>
         <div class="card stripe t">
