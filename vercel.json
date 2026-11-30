@@ -1,0 +1,6 @@
+{
+  "installCommand": "HUSKY=0 pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm --filter @haalchaal/web exec vite build",
+  "outputDirectory": "apps/web/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
